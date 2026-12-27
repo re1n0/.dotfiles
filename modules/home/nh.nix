@@ -1,7 +1,7 @@
 {config, ...}: {
   programs.nh = {
     enable = true;
-    flake = "${config.home.homeDirectory}/rainyOS";
+    flake = "${config.home.homeDirectory}/.dotfiles";
   };
 
   programs.nh.clean = {
